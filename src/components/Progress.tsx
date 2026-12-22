@@ -25,6 +25,31 @@ export function ProgressBar({
   );
 }
 
+/** Diagonal-stripe progress fill — the reference's signature bar texture. */
+export function HatchBar({
+  value,
+  color = "#4070f2",
+  className,
+}: {
+  value: number;
+  color?: string;
+  className?: string;
+}) {
+  return (
+    <div className={cn("h-2.5 w-full overflow-hidden rounded-full bg-zinc-100", className)}>
+      <motion.div
+        initial={{ width: 0 }}
+        animate={{ width: `${Math.min(100, Math.max(0, value))}%` }}
+        transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
+        className="h-full rounded-full"
+        style={{ background: color }}
+      >
+        <div className="hatch h-full w-full" />
+      </motion.div>
+    </div>
+  );
+}
+
 export function ProgressRing({
   value,
   size = 56,
