@@ -4,7 +4,7 @@ A clean, modern project management dashboard that lets managers and team members
 manage projects, track tasks, monitor deadlines and see team workload from one
 place. Built as a high-fidelity, fully interactive front-end concept.
 
-**Live demo:** deployed on Vercel · **Stack:** React 19 · TypeScript · Vite · Tailwind CSS 4 · Framer Motion · Recharts · lucide-react
+**Live demo:** https://cadence-dashboard-tau.vercel.app · **Stack:** React 19 · TypeScript · Vite · Tailwind CSS 4 · Framer Motion · Recharts · lucide-react
 
 ## What's inside
 
