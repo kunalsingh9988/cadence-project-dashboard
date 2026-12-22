@@ -86,14 +86,14 @@ export function Navbar({
 
   return (
     <header className="sticky top-0 z-30 border-b border-zinc-900/[0.05] bg-canvas/85 backdrop-blur-xl">
-      <div className="mx-auto flex max-w-[1360px] items-center gap-4 px-4 py-3 sm:px-6 lg:px-8">
-        <Logo />
+      <div className="mx-auto flex max-w-[1360px] flex-wrap items-center gap-x-4 gap-y-2 px-4 py-3 sm:px-6 lg:px-8">
+        <Logo className="order-1" />
 
-        <div className="hidden flex-1 justify-center md:flex">
+        <div className="order-3 flex w-full justify-center pb-1 md:order-2 md:w-auto md:flex-1 md:pb-0">
           <NavPills view={view} onNavigate={onNavigate} />
         </div>
 
-        <div className="ml-auto flex items-center gap-2 md:ml-0">
+        <div className="order-2 ml-auto flex items-center gap-2 md:order-3 md:ml-0">
           <button
             onClick={onSearchIcon}
             className="grid size-10 place-items-center rounded-full border border-zinc-900/[0.07] bg-white text-zinc-600 shadow-[0_1px_2px_rgba(16,16,40,0.04)] transition-colors hover:text-zinc-900"
@@ -150,13 +150,6 @@ export function Navbar({
             size="md"
             className="cursor-pointer ring-2 ring-accent-400/70 ring-offset-2 ring-offset-canvas transition-transform hover:scale-105"
           />
-        </div>
-      </div>
-
-      {/* mobile nav row */}
-      <div className="border-t border-zinc-900/[0.04] px-4 py-2 md:hidden">
-        <div className="mx-auto w-fit max-w-full overflow-x-auto">
-          <NavPills view={view} onNavigate={onNavigate} />
         </div>
       </div>
     </header>
